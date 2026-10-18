@@ -33,7 +33,7 @@ To check magic bytes for each file, see [wikipedia](https://en.wikipedia.org/wik
 #### JPG (FF D8 ...) <a href="#jpg-ff-d8" id="jpg-ff-d8"></a>
 
 To repair a JPG image , run the following command.\
-&#xNAN;**'\xff\xd8\xff\xe0\x00\x10\x4a\x46\x49\x46\x00\x01'** means **‘. . . . . . JFIF . .’**. It identifies JPG format.
+**'\xff\xd8\xff\xe0\x00\x10\x4a\x46\x49\x46\x00\x01'** means **‘. . . . . . JFIF . .’**. It identifies JPG format.
 
 ```shellscript
 # of=example.jpg: Write to file
@@ -56,7 +56,7 @@ xxd example.jpg | head
 #### PNG (89 50 4E 47 ...) <a href="#png-89-50-4e-47" id="png-89-50-4e-47"></a>
 
 To repair a PNG image, run the following command.\
-&#xNAN;**'\x89\x50\x4E\x47'** means **‘. PNG’**. It identifies PNG format.
+**'\x89\x50\x4E\x47'** means **‘. PNG’**. It identifies PNG format.
 
 ```shellscript
 printf '\x89\x50\x4e\x47' | dd of=example.png bs=4 conv=notrunc

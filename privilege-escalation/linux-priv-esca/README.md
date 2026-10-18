@@ -595,7 +595,7 @@ tcpdump -i lo -A
 
 If some command is executed in processes as our current user, we can override the command to our arbitrary command.\
 Assume **`sudo cat /etc/shadow`** command is executed in the process.\
-&#xNAN;**`sudo`** command asks the password of the current user. So if we don't have the current user's password yet, worth getting the password.
+**`sudo`** command asks the password of the current user. So if we don't have the current user's password yet, worth getting the password.
 
 To do so, we can create the fake **`sudo`** command under the current user’s home directory.
 

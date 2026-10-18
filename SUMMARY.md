@@ -259,6 +259,7 @@
   * [From Misconfigured Certificate Template to Domain Admin](active-directory/active-directory-and-kerberos-abuse/from-misconfigured-certificate-template-to-domain-admin.md)
   * [Shadow Credentials](active-directory/active-directory-and-kerberos-abuse/shadow-credentials.md)
   * [Abusing Trust Account$: Accessing Resources on a Trusted Domain from a Trusting Domain](active-directory/active-directory-and-kerberos-abuse/abusing-trust-accountusd-accessing-resources-on-a-trusted-domain-from-a-trusting-domain.md)
+* [Active Directory Penetration Testing Playbook](active-directory/active-directory-penetration-testing-playbook.md)
 
 ## Reversing, forensics & misc
 
