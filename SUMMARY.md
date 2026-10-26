@@ -296,6 +296,7 @@
 * [Pentesting Web checklist](hacking-manuel/pentesting-web-checklist/README.md)
   * [Methodology](hacking-manuel/pentesting-web-checklist/methodology.md)
   * [Web Security Testing Guide Checklist](hacking-manuel/pentesting-web-checklist/web-security-testing-guide-checklist.md)
+* [API Pentest Notes](hacking-manuel/api-pentest-notes.md)
 
 ## RECONNAISSANCE
 
@@ -1320,3 +1321,34 @@
 * [Master assessment mindmaps](tools/master-assessment-mindmaps.md)
 * [Convert PuTTY Key to OpenSSH Key](tools/convert-putty-key-to-openssh-key.md)
 * [Decrypt SolarPuTTY Sessions Files](tools/decrypt-solarputty-sessions-files.md)
+
+## Blue Team Notes&#x20;
+
+***
+
+* [Blue-team-cheat-sheets](blue-team-cheat-sheets/README.md)
+  * [linux intrusion discovery](blue-team-cheat-sheets/linux-intrusion-discovery.md)
+  * [searching through files](blue-team-cheat-sheets/searching-through-files.md)
+  * [reverse engineering malware](blue-team-cheat-sheets/reverse-engineering-malware.md)
+  * [ssh forwarding](blue-team-cheat-sheets/ssh-forwarding.md)
+  * [snort](blue-team-cheat-sheets/snort.md)
+  * [nmap](blue-team-cheat-sheets/nmap.md)
+  * [silk rwfilter](blue-team-cheat-sheets/silk-rwfilter.md)
+  * [argus tcpdump tshark ngrep](blue-team-cheat-sheets/argus-tcpdump-tshark-ngrep.md)
+  * [bro zeek logs](blue-team-cheat-sheets/bro-zeek-logs.md)
+  * [scapy](blue-team-cheat-sheets/scapy.md)
+  * [gpg firefox iptables](blue-team-cheat-sheets/gpg-firefox-iptables.md)
+  * [compilers notes](blue-team-cheat-sheets/compilers-notes.md)
+  * [security assessment report](blue-team-cheat-sheets/security-assessment-report.md)
+  * [README](blue-team-cheat-sheets/readme.md)
+  * [incident handling forms](blue-team-cheat-sheets/incident-handling-forms.md)
+  * [linux unix intrusion detection](blue-team-cheat-sheets/linux-unix-intrusion-detection.md)
+  * [social engineering](blue-team-cheat-sheets/social-engineering.md)
+  * [ddos](blue-team-cheat-sheets/ddos.md)
+  * [ipv4 subnetting](blue-team-cheat-sheets/ipv4-subnetting.md)
+  * [http ftp codes](blue-team-cheat-sheets/http-ftp-codes.md)
+  * [decimal binary hex](blue-team-cheat-sheets/decimal-binary-hex.md)
+  * [common ports](blue-team-cheat-sheets/common-ports.md)
+  * [osi model](blue-team-cheat-sheets/osi-model.md)
+  * [ipv6](blue-team-cheat-sheets/ipv6.md)
+  * [ipv4 tcp udp icmp headers](blue-team-cheat-sheets/ipv4-tcp-udp-icmp-headers.md)
