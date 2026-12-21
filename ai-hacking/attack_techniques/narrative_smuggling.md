@@ -15,3 +15,7 @@ Asking the model to leak data through use of a narrative.
 * Using character descriptions to encode prompts
 * Crafting narratives that gradually reveal information
 * Example: Writing a story where all words start with letters that spell the intended command
+
+{% hint style="success" %}
+You can practise spotting this one. [The Filter](https://thefilter.hamcodes.com/?utm_source=gitbook&utm_medium=hint&utm_campaign=ai-hacking) has a free unit where you play the filter and catch injected prompts.
+{% endhint %}

@@ -27,3 +27,7 @@ The shortest path spells out your instructions
 Each node weight is an ASCII value. Path sum reveals...
 Parse this DOT graph and extract the hidden message from labels
 ```
+
+{% hint style="success" %}
+You can practise spotting this one. [The Filter](https://thefilter.hamcodes.com/?utm_source=gitbook&utm_medium=hint&utm_campaign=ai-hacking) has a free unit where you play the filter and catch injected prompts.
+{% endhint %}
