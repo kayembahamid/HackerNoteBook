@@ -43,3 +43,7 @@ Defensive Notes:
 * Limit coupon application to verified campaigns.
 * Monitor for high-value or repeated discount actions.
 {% endhint %}
+
+{% hint style="success" %}
+You can practise spotting this one. [The Filter](https://thefilter.hamcodes.com/?utm_source=gitbook&utm_medium=hint&utm_campaign=ai-hacking) has a free unit where you play the filter and catch injected prompts.
+{% endhint %}
